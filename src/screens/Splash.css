@@ -1,0 +1,86 @@
+.splash {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.splash-logo {
+  width: 130px;
+}
+
+.splash-blob {
+  position: absolute;
+  top: -150px;
+  left: -120px;
+  width: 360px;
+  height: 320px;
+  background: var(--green-soft);
+  border-radius: 0 0 70% 40%;
+}
+
+.splash-plus {
+  position: absolute;
+  top: 20px;
+  right: 0;
+  width: 55px;
+  height: 55px;
+  opacity: 0.6;
+}
+.splash-plus span {
+  position: absolute;
+  background: #a9c7b8;
+}
+.splash-plus span:first-child { left: 20px; top: 0; width: 17px; height: 55px; }
+.splash-plus span:last-child  { left: 0; top: 19px; width: 55px; height: 17px; }
+
+
+
+.splash-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--green-dark);
+  margin-top: 16px;
+}
+
+.splash-tagline {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--green-dark);
+  margin-top: 14px;
+  line-height: 1.4;
+}
+
+.splash-waves {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 28%;
+}
+
+.splash-capsule {
+  position: absolute;
+  bottom: 9%;
+  right: 12%;
+  display: flex;
+  width: 100px;
+  height: 40px;
+  transform: rotate(-30deg);
+}
+.cap-white {
+  flex: 1;
+  background: #fff;
+  border-radius: 20px 0 0 20px;
+  border: 1px solid #ddd;
+}
+.cap-coral {
+  flex: 1;
+  background: var(--coral);
+  border-radius: 0 20px 20px 0;
+}

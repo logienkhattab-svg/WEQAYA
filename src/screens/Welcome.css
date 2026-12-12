@@ -1,0 +1,81 @@
+.welcome {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(40px, 10%, 90px) 25px 30px;
+}
+
+.welcome-small {
+  font-size: 30px;
+  font-weight: 700;
+  color: #17443a;
+}
+
+.welcome-title {
+  font-size: 56px;
+  font-weight: 800;
+  color: var(--green-dark);
+  line-height: 1.1;
+}
+
+.welcome-tagline {
+  margin-top: 22px;
+  font-size: 18px;
+  color: #5d7d70;
+  line-height: 1.5;
+}
+
+/* السماعة ياخد المساحة الفاضية ويصغر ويكبر حسب الشاشة */
+.welcome-steth {
+  flex: 1;
+  min-height: 0;
+  width: 70%;
+  margin: 24px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.welcome-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 22%;
+  z-index: 0;
+}
+
+.welcome-bottom {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.btn-primary {
+  width: 100%;
+  height: 58px;
+  border: none;
+  border-radius: 30px;
+  background: var(--green-dark);
+  color: #fff;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(28, 92, 76, 0.25);
+}
+
+.welcome-login {
+  margin-top: 16px;
+  font-size: 15px;
+  color: #5d7d70;
+}
+.welcome-login a {
+  color: var(--green-dark);
+  font-weight: 700;
+  text-decoration: underline;
+}

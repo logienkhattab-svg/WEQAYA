@@ -1,0 +1,53 @@
+.profile {
+  padding: 40px 22px 20px;
+  color: var(--green-dark, #143d33);
+}
+.profile h1 { margin-bottom: 16px; font-size: 24px; font-weight: 800; text-align: center; }
+.pf-card {
+  margin-bottom: 14px;
+  padding: 18px 20px;
+  background: #fff;
+  border-radius: 28px;
+}
+.pf-card h3 { margin-bottom: 12px; font-size: 19px; }
+.pf-card label { display: block; margin-bottom: 10px; font-size: 14px; color: #5d7d70; }
+.pf-card input:not([type="checkbox"]), .pf-card select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 14px;
+  border: 1.5px solid #dfe3dc;
+  border-radius: 16px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 16px;
+}
+.pf-card .pf-check { display: flex; align-items: center; gap: 10px; font-size: 16px; }
+.pf-check input { width: 20px; height: 20px; }
+.pf-btn {
+  width: 100%;
+  height: 54px;
+  margin-bottom: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #1c5c4c;
+  color: #fff;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pf-file { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.pf-file button {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 15px;
+  color: inherit;
+  cursor: pointer;
+}
+.pf-file .pf-del { flex-shrink: 0; color: #d93b3b; font-weight: 800; }
+.pf-card .pf-add { margin: 8px 0 0; font-size: 16px; font-weight: 800; color: #1c5c4c; cursor: pointer; }

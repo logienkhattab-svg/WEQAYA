@@ -1,0 +1,151 @@
+.add-med {
+  height: 100%;
+  overflow-y: auto;
+  padding: 24px 22px 40px;
+  scrollbar-width: none;
+}
+.add-med::-webkit-scrollbar { display: none; }
+
+.add-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 8px;
+  color: var(--green-dark);
+}
+.add-head h1 { font-size: 28px; font-weight: 800; }
+.add-back {
+  display: flex;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: none;
+  color: var(--green-dark);
+  cursor: pointer;
+}
+.add-back svg { width: 100%; height: 100%; }
+
+.field-label {
+  display: block;
+  margin: 16px 0 6px 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.field {
+  width: 100%;
+  height: 52px;
+  padding: 0 20px;
+  background: #fcfcfc;
+  border: 1.5px solid #dfe3dc;
+  border-radius: 30px;
+  outline: none;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--green-dark);
+}
+.field::placeholder { color: #5d7d70; }
+
+.times { display: grid; gap: 10px; }
+
+.chips { display: flex; gap: 10px; }
+.chip {
+  flex: 1;
+  height: 48px;
+  border: 1.5px solid #dfe3dc;
+  border-radius: 26px;
+  background: #fcfcfc;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--green-dark);
+  cursor: pointer;
+}
+.chip.active { background: var(--green-dark); color: #fff; }
+
+.hint { margin: 14px 6px 4px; font-size: 14px; color: #5d7d70; }
+.add-error { margin: 6px 6px 0; font-size: 14px; font-weight: 700; color: var(--red); }
+.add-med .btn-primary { margin-top: 18px; }
+.my-meds-title {
+  margin: 30px 6px 10px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--green-dark);
+}
+
+.my-med {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 14px 18px;
+  background: #fcfcfc;
+  border-radius: 22px;
+  color: var(--green-dark);
+}
+.my-med p {
+  margin-top: 2px;
+  font-size: 14px;
+  color: #5d7d70;
+}
+
+.my-med-del {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #f8dcd8;
+  font-size: 18px;
+  cursor: pointer;
+}
+.my-meds-title {
+  margin: 30px 6px 10px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--green-dark);
+}
+
+.my-med {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 14px 18px;
+  background: #fcfcfc;
+  border-radius: 22px;
+  color: var(--green-dark);
+}
+.my-med p {
+  margin-top: 2px;
+  font-size: 14px;
+  color: #5d7d70;
+}
+
+.my-med-del {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #f8dcd8;
+  font-size: 18px;
+  cursor: pointer;
+}
+/* نافذة الحذف (بتستخدم نفس شكل .alarm-overlay و .alarm-card من Home.css) */
+.btn-danger {
+  width: 100%;
+  height: 58px;
+  border: none;
+  border-radius: 30px;
+  background: var(--red);
+  color: #fff;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(216, 56, 56, 0.25);
+}

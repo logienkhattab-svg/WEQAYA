@@ -1,0 +1,125 @@
+.auth {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.auth-blob-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 88%;
+  height: 190px;
+  background: #d8dcd4;
+  border-bottom-right-radius: 100% 100%;
+  border-bottom-left-radius: 40px 60px;
+}
+
+.auth-blob-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 20%;
+  background: #d8dcd4;
+  border-top-left-radius: 100% 100%;
+}
+
+.auth-plus {
+  position: absolute;
+  top: 28px;
+  right: 14px;
+  width: 60px;
+  height: 60px;
+}
+.auth-plus span {
+  position: absolute;
+  background: #b7cdc2;
+}
+.auth-plus span:first-child { left: 21px; top: 0; width: 18px; height: 60px; }
+.auth-plus span:last-child  { left: 0; top: 21px; width: 60px; height: 18px; }
+
+.auth-back {
+  position: absolute;
+  top: 56px;
+  left: 20px;
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  color: var(--green-dark);
+  cursor: pointer;
+}
+
+.auth-content {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow-y: auto;
+  padding: 110px 25px 40px;
+  scrollbar-width: none; /* نخفي شريط الـ scroll عشان الشكل يفضل نضيف */
+}
+.auth-content::-webkit-scrollbar {
+  display: none;
+}
+
+.auth-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--green-dark);
+}
+
+.auth-subtitle {
+  font-size: 18px;
+  color: var(--green-dark);
+  margin: 6px 0 32px;
+}
+
+.auth-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4px 0 22px;
+  font-size: 15px;
+  color: #5d7d70;
+}
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.remember input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--green-dark);
+}
+.link {
+  color: var(--green-dark);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.auth .btn-primary {
+  margin-top: 12px;
+}
+
+.auth-switch {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 15px;
+  color: #5d7d70;
+}
+.auth-switch a {
+  color: var(--green-dark);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.auth-success {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--green-dark);
+}

@@ -1,0 +1,14 @@
+.app-layout {
+  position: relative;
+  height: 100%;
+}
+
+.app-content {
+  height: 100%;
+  overflow-y: auto;
+  padding-bottom: 110px; /* مساحة عشان الـ bar مايغطيش المحتوى */
+  scrollbar-width: none;
+}
+.app-content::-webkit-scrollbar {
+  display: none;
+}

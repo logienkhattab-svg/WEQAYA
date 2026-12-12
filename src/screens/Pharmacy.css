@@ -1,0 +1,131 @@
+.pharmacy {
+  padding: 18px 22px 20px;
+}
+
+.ph-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 0 16px;
+  color: var(--green-dark);
+}
+.ph-head h1 { font-size: 24px; font-weight: 800; }
+.ph-back, .ph-spacer { width: 32px; height: 32px; }
+.ph-back {
+  border: none;
+  background: none;
+  color: var(--green-dark);
+  cursor: pointer;
+}
+
+.ph-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 54px;
+  padding: 0 20px;
+  background: #fff;
+  border: 1.5px solid #dfe3dc;
+  border-radius: 30px;
+  color: #5d7d70;
+  font-size: 17px;
+}
+.ph-pill svg { width: 24px; height: 24px; }
+
+.ph-find {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 22px 20px;
+  background: var(--green-soft);
+  border-radius: 28px;
+  color: var(--green-dark);
+}
+.ph-find h2 { font-size: 21px; font-weight: 800; line-height: 1.25; }
+.ph-find-btn {
+  margin-top: 14px;
+  height: 50px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 28px;
+  background: var(--green-dark);
+  color: #fff;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ph-find-btn:disabled { opacity: 0.7; }
+.ph-shop { width: 42%; flex-shrink: 0; }
+
+.ph-list-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 22px 0 12px;
+  color: var(--green-dark);
+}
+.ph-list-head h3 { font-size: 21px; font-weight: 800; }
+.ph-see {
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  color: #4f7466;
+  cursor: pointer;
+}
+
+.ph-msg {
+  margin: 8px 6px 14px;
+  font-size: 15px;
+  color: #5d7d70;
+}
+
+.ph-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  background: #fff;
+  border-radius: 26px;
+  box-shadow: 0 4px 14px rgba(28, 92, 76, 0.08);
+  color: var(--green-dark);
+}
+.ph-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: #e4ece8;
+}
+.ph-icon svg { width: 28px; height: 28px; }
+.ph-info { flex: 1; min-width: 0; }
+.ph-info b {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 18px;
+}
+.ph-info p { margin-top: 2px; font-size: 15px; color: #5d7d70; }
+.ph-go {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #e4ece8;
+  color: var(--green-dark);
+  cursor: pointer;
+}
+.ph-go svg { width: 22px; height: 22px; }

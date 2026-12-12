@@ -1,0 +1,308 @@
+.home {
+  position: relative;
+  padding: 16px 0 10px;
+}
+
+.home-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 300px;
+  background: #dcdfd8;
+  border-bottom-left-radius: 70% 40%;
+  border-bottom-right-radius: 0 0;
+  z-index: 0;
+}
+
+.home > *:not(.home-bg) {
+  position: relative;
+  z-index: 1;
+}
+
+/* فوق */
+.home-top {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 22px;
+}
+
+.pill-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 14px;
+  background: var(--card);
+  border-radius: 30px;
+  box-shadow: 0 4px 14px rgba(28, 92, 76, 0.1);
+  color: var(--green-dark);
+  font-size: 20px;
+}
+.avatar {
+  display: flex;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #a9c7b8;
+  align-items: center;
+  justify-content: center;
+}
+.avatar svg { width: 22px; height: 22px; }
+.bolt { width: 22px; height: 22px; }
+.date-box { padding: 0 18px; gap: 12px; }
+.date-box svg { width: 24px; height: 24px; }
+
+/* الأسبوع */
+.week {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 14px 0;
+}
+.day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 44px;
+}
+.day-letter { font-size: 15px; font-weight: 600; color: #3f6b5d; }
+.day-num {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--green-dark);
+  border-radius: 50%;
+}
+.day-num.selected {
+  background: #d3e4da;
+  border: 3px solid #fff;
+}
+.dot { width: 8px; height: 8px; border-radius: 50%; }
+.dot.green { background: #2c8a6a; }
+.dot.coral { background: #ee7468; }
+.dot.none { background: transparent; }
+
+/* الكبسولة */
+.mascot {
+  display: block;
+  width: 78%;
+  margin: 6px auto 0;
+}
+
+.next-title {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--green-dark);
+}
+.next-sub {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 16px;
+  color: #5d7d70;
+}
+.next-sub svg { width: 20px; height: 20px; }
+
+/* الأزرار */
+.actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 18px 10px 0;
+}
+.action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+.action-circle {
+  width: 66px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--green-dark);
+  box-shadow: 0 4px 14px rgba(28, 92, 76, 0.1);
+}
+.action-circle.primary {
+  background: var(--green-dark);
+  color: #fff;
+}
+.action-circle svg { width: 28px; height: 28px; }
+.action-label { font-size: 15px; font-weight: 600; color: #5d7d70; }
+.action:first-child .action-label { color: var(--green-dark); font-weight: 800; }
+
+/* Insights */
+.insights-title {
+  padding: 22px 22px 12px;
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--green-dark);
+}
+.insights {
+  display: flex;
+  gap: 12px;
+  padding: 0 22px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.insights::-webkit-scrollbar { display: none; }
+
+.insight {
+  flex-shrink: 0;
+  width: 160px;
+  padding: 18px 16px;
+  border-radius: 24px;
+  color: var(--green-dark);
+}
+.insight-title { font-size: 15px; font-weight: 800; }
+.big { font-size: 40px; font-weight: 800; line-height: 1.2; }
+.small { font-size: 14px; color: #4f7466; }
+.insight-link {
+  margin-top: 14px;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--green-dark);
+  cursor: pointer;
+}
+.dots { display: flex; gap: 6px; margin-top: 8px; }
+.dots i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--green-dark);
+}
+.dots i.filled { background: var(--green-dark); }
+/* نافذة الـ Alarm */
+.alarm-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(23, 51, 43, 0.45);
+}
+
+.alarm-card {
+  width: 100%;
+  padding: 28px 22px 20px;
+  text-align: center;
+  background: #fcfcfc;
+  border-radius: 30px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+  color: var(--green-dark);
+}
+
+.alarm-icon {
+  font-size: 46px;
+}
+.alarm-card h2 {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: 800;
+}
+.alarm-med {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.alarm-time {
+  margin: 4px 0 20px;
+  font-size: 16px;
+  color: #5d7d70;
+}
+.alarm-later {
+  margin-top: 14px;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  color: #5d7d70;
+  cursor: pointer;
+}
+/* اليوم والتاريخ بقوا أزرار: نشيل شكل الزرار العادي */
+button.day,
+button.pill-box {
+  border: none;
+  background: none;
+  padding: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button.pill-box {
+  background: var(--card);
+  padding: 0 18px;
+}
+.insights-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 22px;
+}
+
+.add-btn {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  border: none;
+  border-radius: 50%;
+  background: var(--green-dark);
+  color: #fff;
+  font-family: inherit;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.toast {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 18px;
+  background: #f8d0c8;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  color: var(--green-dark);
+  cursor: pointer;
+}
+.week {
+  display: flex;
+  gap: 0;
+  padding-left: 0;
+  padding-right: 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.week::-webkit-scrollbar { display: none; }
+.week .day { flex: 0 0 calc(100% / 7); scroll-snap-align: start; }

@@ -1,0 +1,46 @@
+:root {
+  --green-dark: #1f5c4d;
+  --green-soft: #cbd9d1;
+  --bg: #faf0ec;
+  --coral: #f0866f;
+  --red: #d93b3b;
+  --yellow: #e8b04a;
+  --text: #17443a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Nunito", system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+}
+
+#root {
+  width: 100%;
+  max-width: 430px;
+  height: 100dvh;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* تابلت ولابتوب */
+@media (min-width: 600px) {
+  body {
+    background: #e6dcd6;
+  }
+  #root {
+    height: min(844px, calc(100dvh - 32px));
+    border-radius: 36px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+  }
+}
