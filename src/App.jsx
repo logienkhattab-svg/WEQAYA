@@ -16,11 +16,12 @@ import Emergency from "./screens/Emergency";
 import Profile from "./screens/Profile";
 import Chat from "./screens/Chat";
 import AddMedicine from "./screens/AddMedicine";
+import Report from "./screens/Report"; // ← اتضاف
 
 function App() {
   return (
     <MedsProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           <Route path="/" element={<Splash />} />
           <Route path="/welcome" element={<Welcome />} />
@@ -41,6 +42,7 @@ function App() {
 
           {/* من غير bar */}
           <Route path="/add-medicine" element={<AddMedicine />} />
+          <Route path="/report" element={<Report />} /> {/* ← اتضاف */}
         </Routes>
       </BrowserRouter>
     </MedsProvider>
