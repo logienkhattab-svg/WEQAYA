@@ -20,7 +20,7 @@ const CONTACTS = [
   ["doctor", "Doctor"],
 ];
 
-/* ← اتعدّل: كل البيانات اللي ممكن تظهر في الـ QR */
+/* كل البيانات اللي ممكن تظهر في التقرير */
 const QR_FIELDS = [
   ["name", "Name"],
   ["age", "Age"],
@@ -82,15 +82,18 @@ function Emergency() {
     setPopup(null);
   };
 
-  /* ← اتعدّل: الـ QR بيمشي على اختياراتك في الـ Profile */
+  /* ← اتعدّل: الـ QR بيفتح صفحة تقرير، وبيمشي على اختياراتك في الـ Profile */
   const show = (k) => patient.share?.[k] !== false;
-  const qrText = [
-    "EMERGENCY INFO",
-    ...QR_FIELDS.filter(([k]) => show(k)).map(([k, label]) => `${label}: ${patient[k] || "-"}`),
-    ...(show("meds")
-      ? [`Medicines: ${meds.map((m) => `${m.name} ${m.dose}`).join(", ") || "-"}`]
-      : []),
-  ].join("\n");
+  const report = {};
+  QR_FIELDS.forEach(([k]) => {
+    if (show(k) && patient[k]) report[k] = patient[k];
+  });
+  if (show("meds")) report.meds = meds.map((m) => `${m.name} ${m.dose}`);
+
+  const encoded = encodeURIComponent(
+    btoa(unescape(encodeURIComponent(JSON.stringify(report))))
+  );
+  const qrText = `${window.location.origin}${import.meta.env.BASE_URL}report?d=${encoded}`;
 
   const alertText = encodeURIComponent(
     `Emergency! ${patient.name || "I"} may need help. Heart rate: ${DEMO_BPM} bpm.`
